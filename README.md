@@ -2,6 +2,12 @@
 
 OpenParl GH is a Django web application for organizing, searching, and analyzing Ghanaian parliamentary Hansard debates. It converts parliamentary debate records into structured data and provides tools for exploring sessions, speakers, topics, summaries, and debate analytics.
 
+# GROUP MEMEBERS 
+- OWUSU FOSU CLIFFORD 
+- AMPAABENG DEGRAFT 
+- ANTWI OSEI EMMANUEL 
+
+
 ## Project Goals
 
 - Make parliamentary debate records easier to search and reuse.
